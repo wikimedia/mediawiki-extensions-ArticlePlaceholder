@@ -1,0 +1,33 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"createtopicpage": "Crea na pàjina",
+	"articleplaceholder-desc": "El fornise na pàjina spesiałe co informasion de {{WBREPONAME}} su un dato argomento e l’invito a crear na voze su chel argomento",
+	"articleplaceholder-abouttopic": "Su l’argomento",
+	"articleplaceholder-abouttopic-intro": "Sta pàjina spesiałe ła te dà na panoràmega ràpida de un argomento in baze ai dati de {{WBREPONAME}}.",
+	"articleplaceholder-abouttopic-entityid": "Inserisi un ID de ełemento cofà Q12345",
+	"articleplaceholder-abouttopic-submit": "Crea",
+	"articleplaceholder-abouttopic-no-entity-error": "Sto cuà no’l xe un ID de ełemento vàłido.",
+	"articleplaceholder-abouttopic-create-article-title": "Crea na voze nova",
+	"articleplaceholder-abouttopic-create-article-label": "Tìtoło de ła voze",
+	"articleplaceholder-abouttopic-create-article-mandatory": "El tìtoło de ła voze el xe obligatorio.",
+	"articleplaceholder-abouttopic-create-article-button": "Crea na voze",
+	"articleplaceholder-abouttopic-create-empty-article-button": "Taca na voze nova",
+	"articleplaceholder-abouttopic-translate-article-label": "Łéngua sorjente:",
+	"articleplaceholder-abouttopic-translate-article-button": "Traduzi ła voze",
+	"articleplaceholder-abouttopic-create-article-submit-button": "Invia",
+	"articleplaceholder-abouttopic-article-exists-error": "Eziste za na voze co sto nome",
+	"articleplaceholder-abouttopic-lua-entity": "Entità",
+	"articleplaceholder-abouttopic-lua-reference": "Referensa",
+	"articleplaceholder-abouttopic-lua-identifier": "Rizorse esterne",
+	"articleplaceholder-search-header": "Scopri i dati su l’argomento",
+	"articleplaceholder-createpage-title": "Crea $1",
+	"articleplaceholder-createpage-alreadyexists": "Ła pàjina col tìtoło $1 ła eziste za. Sieji un altro tìtoło.",
+	"articleplaceholder-createpage-notitleprovided": "No xe stà inserìo nissun tìtoło. Inserisi un tìtoło par ła pàjina che te vol crear.",
+	"articleplaceholder-createpage-invalidtitleprovided": "El tìtoło che te ghe inserìo no’l xe vàłido. Fornisi un tìtoło vàłido.",
+	"articleplaceholder-abouttopic-topmessage-text": "Sta cuà ła xe na vista automàtega bazà su [$1 dati da {{WBREPONAME}}].<br />No ghe xe ncora na voze conpleta, ma te połi jutar a crearla.",
+	"articleplaceholder-abouttopic-icon-title": "Informasion"
+}
