@@ -1,11 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"createtopicpage": "ورقہ بݨاؤ",
+	"articleplaceholder-desc": "کہیں خاص موضوع دے بارے وچ {{WBREPONAME}} معلومات دے نال ہک خاص صفحہ فراہم کریندے، موضوع کیتے مضمون بݨاوݨ دی دعوت دے نال",
 	"articleplaceholder-abouttopic": "موضوع بارے",
+	"articleplaceholder-abouttopic-intro": "اے خاص صفحہ تہاکوں {{WBREPONAME}} دے ڈیٹا دی بنیاد تے موضوع دا تیز جائزہ ݙیندے۔",
+	"articleplaceholder-abouttopic-entityid": "مہربانی کر کے Q12345 جہی آئٹم ID درج کرو",
 	"articleplaceholder-abouttopic-submit": "دستکاری",
 	"articleplaceholder-abouttopic-no-entity-error": "ایہ ٹھیک آئٹم آئی ڈی کائنی۔",
 	"articleplaceholder-abouttopic-create-article-title": "ہک نواں مضمون بݨاؤ",
@@ -16,9 +20,14 @@
 	"articleplaceholder-abouttopic-translate-article-label": "ماخذ زبان:",
 	"articleplaceholder-abouttopic-translate-article-button": "مضمون دا ترجمہ کرو",
 	"articleplaceholder-abouttopic-create-article-submit-button": "جمع کرواؤ",
+	"articleplaceholder-abouttopic-article-exists-error": "ایں ناں دا مضمون پہلے توں موجود ہے",
 	"articleplaceholder-abouttopic-lua-entity": "ہستی",
 	"articleplaceholder-abouttopic-lua-reference": "حوالہ",
 	"articleplaceholder-abouttopic-lua-identifier": "ٻاہرلے ماخذ",
+	"articleplaceholder-search-header": "موضوع تے ڈیٹا دریافت کرو",
 	"articleplaceholder-createpage-title": "خلقو $1",
+	"articleplaceholder-createpage-alreadyexists": "$1 عنوان آلا صفحہ پہلے توں موجود ہے۔ مہربانی کر کے کوئی ٻیا چݨو۔",
+	"articleplaceholder-createpage-invalidtitleprovided": "تساں جیہڑا عنوان درج کیتا ہے اوہ غلط ہے۔ مہربانی کر کے درست عنوان فراہم کرو۔",
+	"articleplaceholder-abouttopic-topmessage-text": "اے [$1 {{WBREPONAME}} دے ڈیٹا] تے مبنی ہک خودکار منظر ہے۔<br />ہݨ تئیں مکمل مضمون کائنی، پر تساں ہک بݨاوݨ وچ مدد کر سڳدو۔",
 	"articleplaceholder-abouttopic-icon-title": "معلومات"
 }
